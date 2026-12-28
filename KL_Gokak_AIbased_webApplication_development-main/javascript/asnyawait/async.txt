@@ -1,0 +1,6 @@
+6. Async and Await
+What is it?
+
+JavaScript normally executes instructions sequentially, but some operations take time, such as API requests and database queries. Async and await help us handle these operations without blocking the entire application.
+
+

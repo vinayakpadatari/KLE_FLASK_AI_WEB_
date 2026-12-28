@@ -1,0 +1,3 @@
+What is it?
+
+Fetch is a built-in JavaScript function used to communicate with external servers and APIs. It sends HTTP requests and receives data, usually in JSON format.
